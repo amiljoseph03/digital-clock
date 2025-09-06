@@ -1,0 +1,121 @@
+
+ @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet"');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'orbitorn', sans-serif; 
+
+     /* font-family: 'VT323', monospace; */
+   transition: all 0.4s ease;
+} 
+
+
+section{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    background-color: rgb(206, 235, 235);
+}
+section .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 230px;
+    max-width: 550px;
+    background-color: aliceblue;
+    box-shadow: 5px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    width: 100%;
+    position: relative;
+}
+
+section .container .time{
+    display: flex;
+    align-items: center;
+}
+ .container .time .time-colon{
+    display: flex;
+    align-items: center;
+    position: relative;
+ }
+ .container .time .time-colon .time-text{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(162, 196, 240);
+    box-shadow: 5px 10px rgba(135, 170, 235, 0.2);
+    height: 100px;
+    width: 100px;
+    border-radius: 6px;
+ }
+ .time .time-colon .time-text .text{
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+ }
+ .time .time-colon .colon{
+    font-size: 35px;
+    font-weight: 600;
+
+ }
+  .time .time-colon .colon{
+    font-size: 40px;
+    margin: 10px;
+
+ }
+ .time .time-colon .time-text .hour , .minute, .second{
+    font-size: 35px;
+    font-weight: 600;
+
+ }
+
+ .time .time-colon .am_pm{
+    position: absolute;
+    top: 0;
+    right: -55px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+ }
+
+ section .container .icons i{
+    position: absolute;
+    right: 17px;
+    top: 17px;
+    height: 22px;
+    width: 22px;
+    background: black;
+    color: white;
+    text-align: center;
+    line-height: 20px;
+    border-radius: 50%;
+    font-size: 12px;
+    cursor: pointer;
+ }
+
+ section .container .icons i.fa-sun{
+   opacity: 0;
+   pointer-events: none;
+ }
+
+  section.dark .container .icons i.fa-sun{
+   opacity: 1;
+   pointer-events: auto;
+ } 
+ section.dark{
+   background: black;
+   color: white;
+ }
+ section.dark .container{
+   background: #414040;
+ }
+  section.dark .container .icons i{
+   background:white;
+   color: black;
+   font-size: 13px;
+ }
